@@ -1,4 +1,4 @@
-# Spendora - AI Expense Manager & Budget Assistant
+# Spendora - AI Expense Tracker & Budget Assistant
 
 > **Tagline:** *"Track Smart. Spend Better. Save More."*
 
